@@ -1,0 +1,71 @@
+.metrics-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+}
+
+.metric-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:24px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.06);
+
+    transition:.25s;
+
+}
+
+.metric-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.metric-icon{
+
+    width:56px;
+
+    height:56px;
+
+    border-radius:14px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:24px;
+
+    margin-bottom:18px;
+
+}
+
+.metric-card h3{
+
+    color:#7B809A;
+
+    font-size:16px;
+
+    font-weight:500;
+
+}
+
+.metric-card h1{
+
+    margin-top:8px;
+
+    color:#20253A;
+
+    font-size:34px;
+
+}

@@ -1,0 +1,59 @@
+import axios from "axios";
+
+const API = "http://localhost:8080/api/bookmarks";
+
+export async function saveBookmark(data, token){
+
+    const response = await axios.post(
+
+        API,
+
+        data,
+
+        {
+            headers:{
+                Authorization:`Bearer ${token}`
+            }
+        }
+
+    );
+
+    return response.data;
+
+}
+
+export async function getBookmarks(userId, token){
+
+    const response = await axios.get(
+
+        `${API}/${userId}`,
+
+        {
+            headers:{
+                Authorization:`Bearer ${token}`
+            }
+        }
+
+    );
+
+    return response.data;
+
+}
+
+export async function deleteBookmark(bookmarkId, token) {
+
+    const response = await axios.delete(
+
+        `http://localhost:8080/api/bookmarks/${bookmarkId}`,
+
+        {
+            headers: {
+                Authorization: `Bearer ${token}`
+            }
+        }
+
+    );
+
+    return response.data;
+
+}

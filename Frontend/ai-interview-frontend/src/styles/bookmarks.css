@@ -1,0 +1,239 @@
+.bookmark-title{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#20253A;
+
+}
+
+.bookmark-subtitle{
+
+    color:#7B8197;
+
+    margin-top:8px;
+
+    margin-bottom:35px;
+
+}
+
+.bookmark-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:28px;
+
+    margin-bottom:24px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+    transition:.3s;
+
+    border:1px solid transparent;
+
+}
+
+.bookmark-card:hover{
+
+    transform:translateY(-4px);
+
+    border-color:#6D5DF6;
+
+    box-shadow:0 18px 40px rgba(109,93,246,.15);
+
+}
+
+.bookmark-card h2{
+
+    font-size:22px;
+
+    color:#20253A;
+
+    margin-bottom:20px;
+
+    line-height:1.5;
+
+}
+
+.bookmark-info{
+
+    display:flex;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:25px;
+
+}
+
+.info-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.info-label{
+
+    font-size:13px;
+
+    color:#A0A5B8;
+
+    margin-bottom:4px;
+
+}
+
+.info-value{
+
+    font-weight:600;
+
+    color:#20253A;
+
+}
+
+.bookmark-footer{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:20px;
+
+}
+
+.difficulty{
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.easy{
+
+    background:#DCFCE7;
+
+    color:#15803D;
+
+}
+
+.medium{
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+}
+
+.hard{
+
+    background:#FEE2E2;
+
+    color:#DC2626;
+
+}
+
+.bookmark-actions{
+
+    display:flex;
+
+    gap:12px;
+
+}
+
+.practice-btn{
+
+    background:#6D5DF6;
+
+    color:white;
+
+    border:none;
+
+    padding:11px 22px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.practice-btn:hover{
+
+    background:#5847ED;
+
+}
+
+.remove-btn{
+
+    background:white;
+
+    border:1px solid #E5E7EB;
+
+    padding:11px 22px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.remove-btn:hover{
+
+    background:#F8F8FF;
+
+    border-color:#6D5DF6;
+
+}
+
+.empty-bookmarks{
+
+    height:60vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:white;
+
+    border-radius:24px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+.empty-bookmarks h2{
+
+    margin-bottom:12px;
+
+    font-size:30px;
+
+}
+
+.empty-bookmarks p{
+
+    color:#7B8197;
+
+}

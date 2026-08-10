@@ -1,0 +1,130 @@
+.interviews-page {
+    padding: 30px;
+    background: #f7f8fc;
+    min-height: 100vh;
+}
+
+.interviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.interviews-header h1 {
+    font-size: 38px;
+    font-weight: 700;
+    color: #1d2340;
+    margin-bottom: 8px;
+}
+
+.interviews-header p {
+    color: #7a7f9a;
+    font-size: 16px;
+}
+
+.interview-search input {
+    width: 340px;
+    height: 52px;
+    border: none;
+    border-radius: 16px;
+    background: white;
+    padding: 0 20px;
+    font-size: 15px;
+    outline: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,.05);
+}
+.recommended-section {
+    margin-bottom: 35px;
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-title h2 {
+    color: #1d2340;
+}
+
+.section-title span {
+    color: #7a7f9a;
+}
+
+.recommended-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+}
+
+.recommended-card {
+    background: white;
+    border-radius: 22px;
+    padding: 28px;
+    min-height: 170px;
+    box-shadow: 0 8px 25px rgba(0,0,0,.05);
+    transition: .3s;
+    cursor: pointer;
+}
+
+.recommended-card:hover {
+    transform: translateY(-5px);
+}
+.category-section {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 35px;
+}
+
+.category-section button {
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    background: white;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.category-section button.active {
+    background: #6C63FF;
+    color: white;
+}
+
+.category-section button:hover {
+    background: #6C63FF;
+    color: white;
+}
+.roles-section h2 {
+    margin-bottom: 20px;
+    color: #1d2340;
+}
+
+.roles-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 24px;
+}
+.no-results {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: #6b7280;
+}
+
+.no-results h3 {
+    color: #1d2340;
+    margin-bottom: 10px;
+}
+
+.no-results p {
+    color: #6b7280;
+}
+.recommended-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+    margin-bottom:40px;
+}

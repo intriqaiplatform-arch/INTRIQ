@@ -1,0 +1,26 @@
+.interview-page{
+    min-height:100vh;
+
+    background:#F4F5FF;
+
+    padding:40px;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:28px;
+}
+.exit-interview-btn{
+    background:#ef4444;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+}
+
+.exit-interview-btn:hover{
+    background:#dc2626;
+}

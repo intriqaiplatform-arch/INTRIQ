@@ -1,0 +1,89 @@
+.insights-card{
+
+    margin-top:35px;
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.06);
+
+}
+
+.insights-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:25px;
+
+}
+
+.insights-header svg{
+
+    font-size:30px;
+
+    color:#6D5DF6;
+
+}
+
+.insights-header h2{
+
+    color:#20253A;
+
+}
+
+.insights-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.insight-item{
+
+    display:flex;
+
+    gap:15px;
+
+    align-items:flex-start;
+
+    padding:18px;
+
+    border-radius:16px;
+
+    background:#F8F7FF;
+
+    transition:.25s;
+
+}
+
+.insight-item:hover{
+
+    transform:translateX(8px);
+
+}
+
+.insight-item span{
+
+    font-size:22px;
+
+}
+
+.insight-item p{
+
+    margin:0;
+
+    color:#4B5563;
+
+    line-height:1.6;
+
+}

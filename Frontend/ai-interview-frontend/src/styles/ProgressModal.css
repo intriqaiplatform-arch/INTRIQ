@@ -1,0 +1,120 @@
+.modal-overlay {
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,.45);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+
+    backdrop-filter: blur(4px);
+
+}
+
+.progress-modal {
+
+    width: 700px;
+    max-height: 80vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    box-shadow: 0 25px 60px rgba(0,0,0,.15);
+
+}
+
+.progress-modal-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+
+}
+
+.progress-modal-header h2 {
+
+    margin: 0;
+
+    font-size: 24px;
+
+    color: #20253a;
+
+}
+
+.progress-modal-header button {
+
+    border: none;
+    background: none;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+}
+
+.progress-modal-body {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 22px;
+
+}
+
+.progress-item {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.progress-right {
+
+    width: 55%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+.progress-bar {
+
+    flex: 1;
+
+    height: 10px;
+
+    background: #ececff;
+
+    border-radius: 999px;
+
+    overflow: hidden;
+
+}
+
+.progress-fill {
+
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        #6d5df6,
+        #8b5cf6
+    );
+
+    border-radius: 999px;
+
+}

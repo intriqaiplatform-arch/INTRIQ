@@ -1,0 +1,181 @@
+.middle-grid{
+
+    display:grid;
+
+    grid-template-columns:1.5fr 1fr 0.9fr;
+
+    gap:24px;
+
+    margin-top:18px;
+
+    margin-bottom:30px;
+
+}
+
+.progress-card{
+
+    background:#FFFFFF;
+
+    border:1px solid #EEF1F8;
+
+    border-radius:22px;
+
+    padding:24px;
+
+    box-shadow:0 10px 30px rgba(17,24,39,.05);
+
+}
+
+.progress-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:28px;
+
+}
+
+.progress-header h2{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#1E2148;
+
+}
+
+.progress-header button{
+
+    border:none;
+
+    background:#F2F0FF;
+
+    color:#6D5DF6;
+
+    padding:8px 16px;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+}
+
+.progress-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 28px;
+    margin-bottom: 22px;
+    box-sizing: border-box;
+}
+
+.progress-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 220px;
+    flex-shrink: 0;
+}
+
+.progress-icon{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:14px;
+
+    background:#F4F2FF;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#6D5DF6;
+
+    font-size:22px;
+
+}
+
+.progress-left span{
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:#1E2148;
+
+    white-space:nowrap;
+
+}
+
+.progress-right{
+
+    flex:1;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding-left:12px;
+
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:10px;
+
+    background:#ECEAF8;
+
+    border-radius:999px;
+
+    overflow:hidden;
+
+}
+
+.progress-fill{
+
+    height:100%;
+
+    border-radius:20px;
+
+    transition:.5s;
+
+}
+
+.progress-right span{
+
+    width:45px;
+
+    text-align:right;
+
+    font-size:15px;
+
+    font-weight:700;
+
+    color:#1E2148;
+
+}
+.dummy-card{
+
+    background:#FFFFFF;
+
+    border-radius:22px;
+
+    min-height:500px;
+
+}

@@ -1,0 +1,67 @@
+.ai-card{
+
+    margin-top:40px;
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+
+}
+
+.ai-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:25px;
+
+    color:#6D5DF6;
+
+}
+
+.ai-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+}
+
+.ai-item p{
+
+    margin:0;
+
+    font-size:16px;
+
+    color:#40465E;
+
+    line-height:1.6;
+
+}
+
+.good{
+
+    color:#22C55E;
+
+    flex-shrink:0;
+
+}
+
+.warn{
+
+    color:#F59E0B;
+
+    flex-shrink:0;
+
+}

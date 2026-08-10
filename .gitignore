@@ -1,0 +1,20 @@
+# Backend secrets
+Backend/ai-interview-platform/ai-interview-platform/src/main/resources/application.properties
+Backend/ai-interview-platform/ai-interview-platform/src/main/resources/application.yml
+
+# Java / Spring Boot
+**/target/
+**/.idea/
+
+# Frontend
+**/node_modules/
+**/dist/
+
+# Environment files
+**/.env
+**/.env.local
+**/.env.development
+**/.env.production
+**/.env.*.local
+# Uploaded resumes
+Backend/ai-interview-platform/uploads/

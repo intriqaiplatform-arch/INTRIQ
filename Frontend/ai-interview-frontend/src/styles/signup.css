@@ -1,0 +1,380 @@
+.signup-page{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px 20px;
+    background:#f7f8ff;
+    box-sizing:border-box;
+}
+
+.signup-container{
+    width:1100px;
+    max-width:95%;
+    min-height:760px;
+    display:flex;
+    background:#fff;
+    border-radius:30px;
+    overflow:hidden;
+    box-shadow:0 20px 60px rgba(116,94,255,.12);
+}
+
+.signup-left{
+    flex:1;
+    background:#eef2ff;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:60px;
+    text-align:center;
+}
+
+.signup-left img{
+    width:500px;
+    max-width:100%;
+}
+
+.signup-left h2{
+    font-size:56px;
+    font-weight:800;
+    color:#1f2937;
+    margin-top:30px;
+}
+
+.signup-left p{
+    margin-top:18px;
+    font-size:24px;
+    color:#6b7280;
+    line-height:1.7;
+}
+
+.signup-right{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:60px;
+}
+
+.signup-right h1{
+    font-size:58px;
+    font-weight:800;
+    margin-bottom:12px;
+    color:#1f2937;
+    line-height:1.1;
+}
+
+.signup-subtitle{
+    margin-top:12px;
+    color:#6b7280;
+    font-size:22px;
+}
+.input-group{
+    display:flex;
+    flex-direction:column;
+    margin-top:22px;
+}
+
+.input-group label{
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.input-group input{
+    height:58px;
+    border:1px solid #ddd;
+    border-radius:14px;
+    padding:0 18px;
+    font-size:16px;
+}
+
+.password-box{
+    position:relative;
+}
+
+.password-box input{
+    width:100%;
+}
+
+.eye-button{
+    position:absolute;
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+    background:none;
+    border:none;
+    cursor:pointer;
+    font-size:18px;
+    color:#666;
+}
+
+.signup-button{
+    margin-top:30px;
+    width:100%;
+    height:58px;
+    border:none;
+    border-radius:14px;
+    background:#6C5CE7;
+    color:white;
+    font-size:18px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.signup-button:hover{
+    background:#5b4dd8;
+}
+
+.signup-success{
+    color:#22c55e;
+    text-align:center;
+    margin-top:15px;
+}
+
+.signup-error{
+    color:#ef4444;
+    text-align:center;
+    margin-top:15px;
+}
+.password-strength{
+
+    margin-top:10px;
+
+}
+
+.strength-bar{
+
+    width:100%;
+
+    height:6px;
+
+    border-radius:50px;
+
+    background:#e5e7eb;
+
+    transition:.3s;
+
+}
+
+.strength-bar.weak{
+
+    width:33%;
+
+    background:#ef4444;
+
+}
+
+.strength-bar.medium{
+
+    width:66%;
+
+    background:#f59e0b;
+
+}
+
+.strength-bar.strong{
+
+    width:100%;
+
+    background:#22c55e;
+
+}
+
+.password-strength p{
+
+    margin-top:6px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+.password-rules{
+
+    margin-top:14px;
+
+}
+
+.password-rules p{
+
+    font-size:14px;
+
+    margin:6px 0;
+
+    transition:0.3s ease;
+
+}
+
+.password-rules .valid{
+
+    color:#16a34a;
+
+    font-weight:600;
+
+}
+
+.password-rules .invalid{
+
+    color:#9ca3af;
+
+}
+/* Password Strength */
+
+.strength-section{
+
+    margin-top:20px;
+
+}
+
+.strength-section p{
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#374151;
+
+    margin-bottom:10px;
+
+}
+
+.strength-bar{
+
+    width:100%;
+
+    height:8px;
+
+    background:#E5E7EB;
+
+    border-radius:999px;
+
+    overflow:hidden;
+
+}
+
+.strength-fill{
+
+    height:100%;
+
+    width:0%;
+
+    transition:.35s ease;
+
+    border-radius:999px;
+
+}
+
+.strength-0{
+
+    width:0%;
+
+}
+
+.strength-1{
+
+    width:25%;
+
+    background:#EF4444;
+
+}
+
+.strength-2{
+
+    width:50%;
+
+    background:#F59E0B;
+
+}
+
+.strength-3{
+
+    width:75%;
+
+    background:#3B82F6;
+
+}
+
+.strength-4{
+
+    width:100%;
+
+    background:#22C55E;
+
+}
+
+
+/* Password Rules */
+
+.password-rules{
+
+    margin-top:18px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.password-rules p{
+
+    color:#9CA3AF;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    margin:0;
+
+}
+
+.password-rules .valid{
+
+    color:#22C55E;
+
+    font-weight:600;
+
+}
+
+
+/* Password Match */
+
+.password-match{
+
+    margin-top:12px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.password-match.success{
+
+    color:#22C55E;
+
+}
+
+.password-match.error{
+
+    color:#EF4444;
+
+}
+
+
+/* Disabled Button */
+
+.signup-button:disabled{
+
+    opacity:.6;
+
+    cursor:not-allowed;
+
+    transform:none;
+
+    box-shadow:none;
+
+}

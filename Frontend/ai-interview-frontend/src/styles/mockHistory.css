@@ -1,0 +1,211 @@
+.history-title {
+
+    font-size: 38px;
+    font-weight: 700;
+    color: #20253A;
+    margin-bottom: 8px;
+
+}
+
+.history-subtitle {
+
+    color: #7B8197;
+    margin-bottom: 35px;
+
+}
+
+.history-card {
+
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr auto;
+
+    align-items: center;
+
+    gap: 20px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 22px 28px;
+
+    margin-bottom: 20px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+
+    transition: 0.3s;
+
+}
+
+.history-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+
+}
+
+.history-left h2 {
+
+    margin: 0;
+    color: #20253A;
+    font-size: 22px;
+
+}
+
+.history-left p {
+
+    margin-top: 8px;
+    color: #8A90A2;
+
+}
+
+.difficulty {
+
+    display: inline-block;
+
+    padding: 8px 16px;
+
+    border-radius: 50px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+.easy {
+
+    background: #E8F8EC;
+
+    color: #1B8F45;
+
+}
+
+.medium {
+
+    background: #FFF5DD;
+
+    color: #C68A00;
+
+}
+
+.hard {
+
+    background: #FFE5E5;
+
+    color: #D63C3C;
+
+}
+
+.history-score {
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: #6D5DF6;
+
+}
+
+.history-duration {
+
+    color: #6B7280;
+
+    font-weight: 500;
+
+}
+
+.report-btn {
+
+    background: #6D5DF6;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+
+}
+
+.report-btn:hover {
+
+    background: #5647E8;
+
+}
+.history-search{
+
+    width:320px;
+
+    padding:14px 18px;
+
+    border:1px solid #E4E7F2;
+
+    border-radius:14px;
+
+    outline:none;
+
+    margin-bottom:30px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.history-search:focus{
+
+    border-color:#6D5DF6;
+
+    box-shadow:0 0 0 4px rgba(109,93,246,.12);
+
+}
+.history-filters{
+
+    display:flex;
+
+    gap:12px;
+
+    margin-bottom:30px;
+
+}
+
+.history-filters button{
+
+    padding:10px 18px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#F3F4F6;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.history-filters button:hover{
+
+    background:#E5E7EB;
+
+}
+
+.active-filter{
+
+    background:#6D5DF6 !important;
+
+    color:white;
+
+}

@@ -1,0 +1,152 @@
+.welcome-section{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+
+    gap:40px;
+
+    margin-top:18px;
+
+    margin-bottom:35px;
+
+}
+
+.welcome-text{
+
+    flex:1;
+
+}
+
+.welcome-text h1{
+
+    font-size:3rem;
+    font-weight:800;
+    color:#1E2148;
+    margin-bottom:10px;
+    line-height:1.2;
+
+}
+
+.welcome-text h1 span{
+
+    color:#1E2148;
+
+}
+
+.welcome-text p{
+
+    font-size:1.35rem;
+    color:#5E6482;
+    font-weight:500;
+
+}
+
+.quote-card{
+
+    width:390px;
+    height:135px;
+margin-top:20px;
+    border-radius:22px;
+
+    background:linear-gradient(90deg,#5D4FEF 0%,#6F5FFF 100%);
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:24px 28px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+}
+
+.quote-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.08);
+
+    top:-120px;
+    right:-80px;
+
+}
+
+.quote-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:140px;
+    height:140px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.05);
+
+    right:25px;
+    top:30px;
+
+}
+
+
+
+.quote-content{
+
+    position:relative;
+
+    z-index:2;
+
+    margin-top:10px;
+
+}
+
+.quote-content p{
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    line-height:1.45;
+
+}
+
+.target-icon{
+
+    position:absolute;
+
+    right:15px;
+
+    bottom:15px;
+
+    width:95px;
+
+    z-index:3;
+
+}
+
+.target-icon img{
+
+    width:100%;
+
+    height:auto;
+
+    display:block;
+
+    object-fit:contain;
+
+}

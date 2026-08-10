@@ -1,0 +1,190 @@
+.question-card {
+
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #ebe9ff;
+
+    border-radius: 26px;
+
+    padding: 34px 36px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 26px;
+
+    box-shadow:
+        0 10px 30px rgba(109,93,246,.08),
+        0 25px 60px rgba(109,93,246,.05);
+
+    transition: .35s ease;
+
+}
+
+.question-card:hover{
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 18px 45px rgba(109,93,246,.12),
+        0 35px 80px rgba(109,93,246,.08);
+
+}
+
+.question-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.question-badge{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:12px 18px;
+
+    background:#f6f4ff;
+
+    color:#6d5df6;
+
+    border:1px solid #e7e2ff;
+
+    border-radius:14px;
+
+    font-weight:600;
+
+    font-size:15px;
+
+}
+
+.question-badge svg{
+
+    color:#6d5df6;
+
+}
+
+.difficulty-badge{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    padding:10px 18px;
+
+    border-radius:14px;
+
+    background:#fff5ea;
+
+    color:#ff8a00;
+
+    border:1px solid #ffe1b6;
+
+    font-weight:600;
+
+    font-size:14px;
+
+}
+
+.difficulty-badge svg{
+
+    color:#ff8a00;
+
+}
+
+.question-title{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#28264a;
+
+    line-height:1.4;
+
+}
+
+.question-description{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#6e7088;
+
+}
+
+@media(max-width:768px){
+
+    .question-card{
+
+        padding:26px;
+
+    }
+
+    .question-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:16px;
+
+    }
+
+    .question-title{
+
+        font-size:28px;
+
+    }
+
+    .question-description{
+
+        font-size:16px;
+
+    }
+
+}
+.bookmark-question-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    background:#6D5DF6;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.bookmark-question-btn:hover{
+
+    background:#5847ED;
+
+}

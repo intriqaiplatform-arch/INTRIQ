@@ -1,0 +1,485 @@
+.how-it-works-page {
+    min-height: 100vh;
+    background: #f8f8fc;
+    padding-top: 120px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.how-hero {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 80px 30px 90px;
+}
+
+.how-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 16px;
+
+    border-radius: 50px;
+
+    background: #eeebff;
+    color: #6c5ce7;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .5px;
+}
+
+.how-hero-badge svg {
+    font-size: 18px;
+}
+
+.how-hero h1 {
+    margin-top: 28px;
+
+    font-size: 64px;
+    line-height: 1.05;
+    font-weight: 800;
+
+    color: #151936;
+    letter-spacing: -2px;
+}
+
+.how-hero h1 span {
+    color: #6c5ce7;
+}
+
+.how-hero p {
+    max-width: 650px;
+    margin: 25px auto 0;
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    color: #69708a;
+}
+
+
+/* =========================
+   PROCESS
+========================= */
+
+.how-process {
+    max-width: 1180px;
+    margin: 0 auto;
+
+    padding: 90px 30px 120px;
+}
+
+.how-section-heading {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.how-section-heading > span {
+    color: #6c5ce7;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.how-section-heading h2 {
+    margin-top: 15px;
+
+    font-size: 42px;
+    line-height: 1.15;
+
+    color: #151936;
+}
+
+.how-section-heading p {
+    margin-top: 15px;
+
+    color: #737990;
+
+    font-size: 16px;
+}
+
+
+/* =========================
+   STEPS
+========================= */
+
+.how-steps {
+    position: relative;
+}
+
+.how-step {
+    position: relative;
+
+    display: grid;
+    grid-template-columns: 70px 80px 1fr;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 30px 35px;
+
+    background: white;
+
+    border: 1px solid #ececf4;
+
+    border-radius: 22px;
+
+    margin-bottom: 22px;
+
+    box-shadow: 0 10px 35px rgba(30, 30, 60, .04);
+
+    transition: .3s;
+}
+
+.how-step:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 18px 45px rgba(30, 30, 60, .09);
+}
+
+.how-step-number {
+    font-size: 15px;
+    font-weight: 800;
+
+    color: #8d87e8;
+}
+
+.how-step-icon {
+    width: 62px;
+    height: 62px;
+
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #eeebff;
+
+    color: #6c5ce7;
+
+    font-size: 28px;
+}
+
+.how-step-content h3 {
+    font-size: 21px;
+
+    color: #171b3d;
+
+    margin-bottom: 8px;
+}
+
+.how-step-content p {
+    max-width: 650px;
+
+    color: #747b92;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================
+   EXPERIENCE
+========================= */
+
+.how-experience {
+    max-width: 1180px;
+
+    margin: 0 auto;
+
+    padding: 90px 30px;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+.how-experience-content > span {
+    color: #6c5ce7;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.how-experience-content h2 {
+    margin-top: 15px;
+
+    font-size: 45px;
+
+    line-height: 1.1;
+
+    color: #151936;
+}
+
+.how-experience-content p {
+    margin-top: 20px;
+
+    color: #737990;
+
+    line-height: 1.7;
+
+    font-size: 16px;
+
+    max-width: 500px;
+}
+
+.how-start-button {
+    margin-top: 28px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 14px 23px;
+
+    border-radius: 14px;
+
+    background: #6c5ce7;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.how-start-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 30px rgba(108, 92, 231, .3);
+}
+
+
+/* =========================
+   INTERVIEW MOCKUP
+========================= */
+
+.how-experience-visual {
+    display: flex;
+
+    justify-content: center;
+}
+
+.experience-card {
+    width: 100%;
+
+    max-width: 480px;
+
+    background: #171936;
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 25px 60px rgba(22, 25, 54, .2);
+}
+
+.experience-card-top {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    color: #aeb2cb;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+.experience-status {
+    padding: 6px 10px;
+
+    border-radius: 8px;
+
+    background: rgba(108, 92, 231, .2);
+
+    color: #a89fff;
+
+    font-size: 10px;
+}
+
+.experience-question {
+    padding: 65px 0 45px;
+}
+
+.experience-question small {
+    color: #8f94b0;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+.experience-question h3 {
+    margin-top: 15px;
+
+    color: white;
+
+    font-size: 25px;
+
+    line-height: 1.35;
+}
+
+.experience-progress {
+    height: 6px;
+
+    background: #30334f;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.experience-progress div {
+    width: 60%;
+
+    height: 100%;
+
+    background: #7666f5;
+
+    border-radius: 10px;
+}
+
+.experience-footer {
+    margin-top: 20px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    color: #9297b4;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   CTA
+========================= */
+
+.how-cta {
+    margin: 80px 30px 60px;
+
+    padding: 90px 30px;
+
+    text-align: center;
+
+    border-radius: 30px;
+
+    background: #171936;
+
+    color: white;
+}
+
+.how-cta > span {
+    color: #a9a1ff;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.how-cta h2 {
+    margin-top: 15px;
+
+    font-size: 45px;
+
+    line-height: 1.1;
+}
+
+.how-cta p {
+    margin-top: 18px;
+
+    color: #aeb2c9;
+
+    font-size: 16px;
+}
+
+.how-cta-button {
+    margin-top: 30px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 15px 25px;
+
+    border-radius: 14px;
+
+    background: #7666f5;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.how-cta-button:hover {
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 30px rgba(118, 102, 245, .35);
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 800px) {
+
+    .how-hero h1 {
+        font-size: 45px;
+    }
+
+    .how-section-heading h2 {
+        font-size: 34px;
+    }
+
+    .how-experience {
+        grid-template-columns: 1fr;
+    }
+
+    .how-step {
+        grid-template-columns: 50px 65px 1fr;
+
+        padding: 25px 20px;
+    }
+
+    .how-cta h2 {
+        font-size: 36px;
+    }
+
+}

@@ -1,0 +1,217 @@
+.practice-page{
+
+    min-height:100vh;
+
+    background:#f6f8fc;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.practice-card{
+
+    width:100%;
+
+    max-width:900px;
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:40px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+.practice-card h1{
+
+    font-size:34px;
+
+    color:#1f2544;
+
+    margin-bottom:30px;
+
+}
+
+.practice-question{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    color:#23253a;
+
+    line-height:1.5;
+
+    margin-bottom:30px;
+
+}
+
+.practice-meta{
+
+    display:flex;
+
+    gap:40px;
+
+    margin-bottom:30px;
+
+}
+
+.meta-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.meta-title{
+
+    font-size:13px;
+
+    color:#8a8fa5;
+
+}
+
+.meta-value{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:#2a2d43;
+
+}
+
+.answer-box{
+
+    width:100%;
+
+    min-height:250px;
+
+    resize:vertical;
+
+    border:2px solid #ececf6;
+
+    border-radius:16px;
+
+    padding:20px;
+
+    font-size:16px;
+
+    margin-top:20px;
+
+    outline:none;
+
+}
+
+.answer-box:focus{
+
+    border-color:#6c63ff;
+
+}
+
+.feedback-btn{
+
+    margin-top:25px;
+
+    background:#6c63ff;
+
+    color:white;
+
+    border:none;
+
+    padding:16px 34px;
+
+    border-radius:14px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.feedback-btn:hover{
+
+    background:#564df4;
+
+}
+.feedback-card{
+
+    margin-top:35px;
+
+    background:#ffffff;
+
+    border-left:5px solid #6D5DF6;
+
+    padding:25px;
+
+    border-radius:16px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.feedback-card h2{
+
+    margin-bottom:20px;
+
+    color:#24263B;
+
+}
+
+.feedback-card pre{
+
+    white-space:pre-wrap;
+
+    font-family:inherit;
+
+    line-height:1.8;
+
+    color:#555;
+
+}
+.back-btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:transparent;
+
+    border:none;
+
+    color:#6D5DF6;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    margin-bottom:25px;
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    color:#5649f6;
+
+    transform:translateX(-4px);
+
+}

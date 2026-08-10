@@ -1,0 +1,75 @@
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.setup-modal {
+    width: 520px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 30px;
+    animation: popup .25s ease;
+}
+
+@keyframes popup {
+    from {
+        transform: scale(.95);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.setup-modal h2 {
+    margin-bottom: 25px;
+}
+
+.setup-group {
+    margin-bottom: 18px;
+}
+
+.setup-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.setup-group input,
+.setup-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.cancel-btn,
+.start-btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: #ececec;
+}
+
+.start-btn {
+    background: #5b6cff;
+    color: white;
+}

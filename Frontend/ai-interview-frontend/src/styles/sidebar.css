@@ -1,0 +1,242 @@
+.sidebar{
+
+    width:280px;
+
+    height:100vh;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+    background:#191B2F;
+
+    color:#FFFFFF;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    padding:28px 22px;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    margin-bottom:45px;
+
+}
+
+.logo-icon{
+
+    width:52px;
+
+    height:52px;
+
+    object-fit:contain;
+
+    flex-shrink:0;
+
+}
+
+.logo h2{
+
+    font-size:20px;
+
+    font-weight:700;
+
+}
+
+.logo p{
+
+    font-size:13px;
+
+    color:#A7ABC9;
+
+    margin-top:2px;
+
+}
+nav ul{
+
+    list-style:none;
+
+}
+
+nav li{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:15px 18px;
+
+    margin-bottom:10px;
+
+    border-radius:16px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    color:#C8CCE7;
+
+    font-size:15px;
+
+    font-weight:500;
+
+}
+
+nav li svg{
+
+    font-size:21px;
+
+}
+
+nav li:hover{
+
+    background:#2A2E4D;
+
+    color:white;
+
+}
+
+nav li.active{
+
+    background:linear-gradient(
+        135deg,
+        #7C6CF4,
+        #6653F2
+    );
+
+    color:white;
+
+}
+
+.arrow{
+
+    margin-left:auto;
+
+}
+.premium-card{
+
+    background:#252946;
+
+    border-radius:22px;
+
+    padding:22px;
+
+    margin-bottom:24px;
+
+}
+
+.premium-card h3{
+
+    font-size:18px;
+
+    margin-bottom:12px;
+
+}
+
+.premium-card p{
+
+    color:#BFC4E2;
+
+    font-size:14px;
+
+    line-height:1.6;
+
+    margin-bottom:20px;
+
+}
+
+.premium-card button{
+
+    width:100%;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:white;
+
+    color:#191B2F;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.premium-card button:hover{
+
+    transform:translateY(-2px);
+
+}
+.logout-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:transparent;
+
+    color:#C8CCE7;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:15px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.logout-btn:hover{
+
+    background:#2A2E4D;
+
+    color:white;
+
+}
+.sidebar-link{
+    text-decoration:none;
+    color:inherit;
+}
+
+.sidebar-link li{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.sidebar-link.active li{
+    background:#635BFF;
+    color:white;
+    border-radius:16px;
+}

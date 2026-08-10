@@ -1,0 +1,82 @@
+.exit-modal-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.55);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    z-index:9999;
+}
+
+.exit-modal{
+
+    width:420px;
+    background:#ffffff;
+    border-radius:16px;
+
+    padding:28px;
+
+    text-align:center;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+
+.exit-modal h2{
+
+    margin:0 0 15px;
+
+    font-size:24px;
+}
+
+.exit-modal p{
+
+    color:#666;
+    line-height:1.6;
+    margin-bottom:30px;
+}
+
+.exit-modal-buttons{
+
+    display:flex;
+    gap:15px;
+}
+
+.stay-btn{
+
+    flex:1;
+    padding:12px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#e5e7eb;
+    cursor:pointer;
+
+    font-weight:600;
+}
+
+.leave-btn{
+
+    flex:1;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#ef4444;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:600;
+}
+
+.leave-btn:hover{
+
+    background:#dc2626;
+}

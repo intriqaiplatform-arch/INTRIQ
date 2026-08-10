@@ -1,0 +1,151 @@
+.modal-overlay {
+
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0,0,0,.45);
+
+    backdrop-filter: blur(4px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    z-index: 9999;
+
+}
+
+.recent-modal {
+
+    width: 650px;
+
+    max-height: 80vh;
+
+    overflow-y: auto;
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 30px;
+
+    box-shadow: 0 25px 60px rgba(0,0,0,.15);
+
+}
+
+.recent-modal-header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+
+}
+
+.recent-modal-header h2 {
+
+    margin: 0;
+
+    color: #1F2A56;
+
+}
+
+.recent-modal-header button {
+
+    border: none;
+
+    background: none;
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+}
+
+.recent-modal-body {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 18px;
+
+}
+
+.recent-modal-item {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 14px 18px;
+
+    border-radius: 14px;
+
+    background: #F8F9FF;
+
+}
+
+.recent-modal-item h4 {
+
+    margin: 0;
+
+    color: #1F2A56;
+
+}
+
+.recent-modal-item p {
+
+    margin-top: 5px;
+
+    color: #7B809A;
+
+    font-size: 14px;
+
+}
+
+.recent-modal-item span {
+
+    background: #EEF0FF;
+
+    padding: 8px 14px;
+
+    border-radius: 10px;
+
+    font-weight: 700;
+
+    color: #1F2A56;
+
+}
+.recent-modal-left {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+
+}
+
+.recent-role-icon {
+
+    width: 46px;
+
+    height: 46px;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 20px;
+
+    flex-shrink: 0;
+
+}

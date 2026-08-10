@@ -1,0 +1,95 @@
+.strength-row{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:30px;
+
+    margin-top:30px;
+
+}
+
+.strength-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:28px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.06);
+
+}
+
+.strength-card h2{
+
+    margin-bottom:20px;
+
+    color:#20253A;
+
+}
+
+.strength-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+.strength-item,
+.weakness-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:14px;
+
+    padding:16px;
+
+    border-radius:14px;
+
+}
+
+.strength-item{
+
+    background:#F0FDF4;
+
+}
+
+.weakness-item{
+
+    background:#FFF7ED;
+
+}
+
+.strength-item span{
+
+    color:#16A34A;
+
+    font-size:20px;
+
+}
+
+.weakness-item span{
+
+    color:#EA580C;
+
+    font-size:20px;
+
+}
+
+.strength-item p,
+.weakness-item p{
+
+    margin:0;
+
+    color:#374151;
+
+    line-height:1.5;
+
+}

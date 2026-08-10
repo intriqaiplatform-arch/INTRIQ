@@ -1,0 +1,59 @@
+.recommended-card{
+    background:#fff;
+    border-radius:22px;
+    padding:24px;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+    box-shadow:0 10px 35px rgba(0,0,0,.05);
+    transition:.3s;
+}
+
+.recommended-card:hover{
+    transform:translateY(-6px);
+}
+
+.recommended-icon{
+    width:58px;
+    height:58px;
+    background:#eef2ff;
+    border-radius:16px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#635bff;
+}
+
+.recommended-card h3{
+    font-size:22px;
+    margin:0;
+}
+
+.recommended-card p{
+    color:#6b7280;
+    line-height:1.5;
+}
+
+.recommended-tag{
+    width:fit-content;
+    padding:6px 14px;
+    background:#eef2ff;
+    color:#635bff;
+    border-radius:30px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.recommended-card button{
+    margin-top:auto;
+    border:none;
+    background:#635bff;
+    color:#fff;
+    padding:12px 18px;
+    border-radius:12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    cursor:pointer;
+}

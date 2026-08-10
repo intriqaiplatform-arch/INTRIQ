@@ -1,0 +1,89 @@
+.suggestion-card{
+
+    margin-top:30px;
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.06);
+
+}
+
+.suggestion-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:25px;
+
+}
+
+.suggestion-header svg{
+
+    font-size:28px;
+
+    color:#6D5DF6;
+
+}
+
+.suggestion-header h2{
+
+    color:#20253A;
+
+}
+
+.suggestion-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.suggestion-item{
+
+    display:flex;
+
+    gap:16px;
+
+    align-items:flex-start;
+
+    background:#F8F7FF;
+
+    padding:18px;
+
+    border-radius:14px;
+
+    transition:.25s;
+
+}
+
+.suggestion-item:hover{
+
+    transform:translateX(6px);
+
+}
+
+.suggestion-item span{
+
+    font-size:22px;
+
+}
+
+.suggestion-item p{
+
+    margin:0;
+
+    color:#4B5563;
+
+    line-height:1.6;
+
+}

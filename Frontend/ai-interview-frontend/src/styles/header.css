@@ -1,0 +1,657 @@
+.dashboard-header{
+    height:90px;
+    background:#FFFFFF;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 35px;
+    border-bottom:1px solid #EEF0F6;
+
+    position:relative;
+    z-index:100;
+}
+
+.header-left {
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.search-container{
+
+    width:500px;
+
+    height:52px;
+
+    background:#FFFFFF;
+
+    border:1px solid #ECEEF5;
+
+    border-radius:16px;
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 18px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.04);
+
+}
+
+.search-icon{
+
+    font-size:22px;
+
+    color:#A0A7B8;
+
+}
+
+.search-container input{
+
+    flex:1;
+
+    margin-left:14px;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    font-size:15px;
+
+    color:#1F2937;
+
+}
+
+.search-container input::placeholder{
+
+    color:#9CA3AF;
+
+}
+
+.header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:28px;
+
+}
+
+.notification-button{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#FFFFFF;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.04);
+
+    cursor:pointer;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.notification-button svg{
+
+    font-size:24px;
+
+    color:#4B5563;
+
+}
+
+.notification-button span{
+
+    position:absolute;
+
+    top:-2px;
+
+    right:-2px;
+
+    width:22px;
+
+    height:22px;
+
+    border-radius:50%;
+
+    background:#7C6CF4;
+
+    color:white;
+
+    font-size:12px;
+
+    font-weight:600;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.profile-section{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    cursor:pointer;
+
+}
+
+.profile-section img{
+
+    width:54px;
+
+    height:54px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+}
+
+.profile-text h4{
+
+    font-size:17px;
+
+    font-weight:700;
+
+    color:#20253A;
+
+    margin-bottom:4px;
+
+}
+
+.profile-text p{
+
+    font-size:14px;
+
+    color:#7C6CF4;
+
+    font-weight:600;
+
+}
+
+.dropdown-icon{
+
+    font-size:22px;
+
+    color:#6B7280;
+
+}
+.profile-wrapper {
+    position: relative;
+}
+
+.profile-section {
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    padding: 6px 8px;
+    border-radius: 12px;
+}
+
+.profile-section:hover {
+    background: #f7f7ff;
+}
+
+.profile-avatar {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #eeeaff;
+    color: #6c5ce7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    flex-shrink: 0;
+}
+
+.profile-text {
+    text-align: left;
+}
+
+.profile-text h4 {
+    margin: 0;
+    font-size: 15px;
+}
+
+.profile-text p {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: #6c5ce7;
+}
+
+.dropdown-icon {
+    font-size: 20px;
+    transition: transform 0.2s ease;
+}
+
+.dropdown-icon.rotated {
+    transform: rotate(180deg);
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 190px;
+    background: white;
+    border-radius: 14px;
+    padding: 8px;
+    box-shadow: 0 12px 35px rgba(30, 30, 60, 0.15);
+    border: 1px solid #eeeeF5;
+    z-index: 1000;
+}
+
+.profile-dropdown button {
+    width: 100%;
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 12px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #202044;
+    text-align: left;
+}
+
+.profile-dropdown button:hover {
+    background: #f5f3ff;
+}
+
+.profile-dropdown button svg {
+    font-size: 19px;
+}
+
+.dropdown-divider {
+    height: 1px;
+    background: #eeeeF5;
+    margin: 6px 4px;
+}
+
+.profile-dropdown .logout-dropdown {
+    color: #ef4444;
+}
+/* ================================
+   NOTIFICATION DROPDOWN
+================================ */
+
+.notification-dropdown {
+    position: absolute;
+
+    top: 78px;
+    right: 75px;
+
+    width: 380px;
+    max-height: 480px;
+
+    background: #ffffff;
+
+    border: 1px solid #e9e9f2;
+    border-radius: 18px;
+
+    box-shadow: 0 18px 45px rgba(25, 25, 60, 0.16);
+
+    overflow: hidden;
+
+    z-index: 2000;
+
+    animation: notificationDropdownIn 0.18s ease-out;
+}
+
+@keyframes notificationDropdownIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* HEADER */
+
+.notification-header {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 17px 20px;
+
+    border-bottom: 1px solid #eeeeF5;
+
+}
+
+.notification-header h3 {
+
+    margin: 0;
+
+    color: #17173a;
+
+    font-size: 17px;
+
+    font-weight: 700;
+
+}
+
+.notification-header button {
+
+    border: none;
+
+    background: transparent;
+
+    color: #6c5ce7;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    padding: 6px 8px;
+
+    border-radius: 7px;
+
+    transition: 0.2s;
+
+}
+
+.notification-header button:hover {
+
+    background: #f1efff;
+
+}
+
+
+/* LIST */
+
+.notification-list {
+
+    max-height: 410px;
+
+    overflow-y: auto;
+
+}
+
+
+/* NOTIFICATION */
+
+.notification-item {
+
+    padding: 16px 20px;
+
+    border-bottom: 1px solid #f0f0f5;
+
+    cursor: pointer;
+
+    background: #ffffff;
+
+    transition: background 0.2s;
+
+}
+
+.notification-item:hover {
+
+    background: #f8f8ff;
+
+}
+
+
+/* UNREAD */
+
+.notification-item.unread {
+
+    background: #f3f1ff;
+
+    border-left: 3px solid #6c5ce7;
+
+}
+
+.notification-item.unread:hover {
+
+    background: #eeebff;
+
+}
+
+
+/* CONTENT */
+
+.notification-content strong {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #17173a;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+}
+
+.notification-content p {
+
+    margin: 0 0 8px;
+
+    color: #62627a;
+
+    font-size: 13px;
+
+    line-height: 1.45;
+
+}
+
+.notification-content small {
+
+    color: #9999ad;
+
+    font-size: 11px;
+
+}
+
+
+/* EMPTY STATE */
+
+.no-notifications {
+
+    padding: 45px 20px;
+
+    text-align: center;
+
+    color: #8b8ba0;
+
+}
+
+.no-notifications p {
+
+    margin: 0;
+
+    font-size: 14px;
+
+}
+
+
+/* SCROLLBAR */
+
+.notification-list::-webkit-scrollbar {
+
+    width: 5px;
+
+}
+
+.notification-list::-webkit-scrollbar-track {
+
+    background: transparent;
+
+}
+
+.notification-list::-webkit-scrollbar-thumb {
+
+    background: #d7d6e8;
+
+    border-radius: 10px;
+
+}
+/* ================================
+   MARK ALL AS READ BUTTON
+================================ */
+
+.notification-header button {
+    border: none;
+    background: #f0edff;
+    color: #6757e8;
+
+    padding: 8px 12px;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.notification-header button:hover {
+    background: #6757e8;
+    color: #ffffff;
+}
+
+.notification-header button:active {
+    transform: scale(0.97);
+}
+.notifications-disabled-message {
+
+    position: absolute;
+
+    top: 72px;
+
+    right: 80px;
+
+    width: 300px;
+
+    background: #ffffff;
+
+    border: 1px solid #eeeeF5;
+
+    border-radius: 16px;
+
+    padding: 16px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    box-shadow:
+        0 15px 40px rgba(30, 30, 60, 0.14);
+
+    z-index: 2000;
+
+    animation: notificationMessageIn 0.2s ease;
+}
+
+
+.notifications-disabled-message > svg {
+
+    width: 38px;
+
+    height: 38px;
+
+    padding: 8px;
+
+    box-sizing: border-box;
+
+    border-radius: 10px;
+
+    background: #eeeaff;
+
+    color: #6c5ce7;
+
+    flex-shrink: 0;
+}
+
+
+.notifications-disabled-message strong {
+
+    display: block;
+
+    color: #202044;
+
+    font-size: 14px;
+
+    margin-bottom: 4px;
+}
+
+
+.notifications-disabled-message p {
+
+    margin: 0;
+
+    color: #7c8198;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+@keyframes notificationMessageIn {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(-8px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
