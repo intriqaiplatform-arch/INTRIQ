@@ -17,4 +17,4 @@ Backend/ai-interview-platform/ai-interview-platform/src/main/resources/applicati
 **/.env.production
 **/.env.*.local
 # Uploaded resumes
-Backend/ai-interview-platform/uploads/
+**/uploads/

@@ -40,3 +40,4 @@ Backend/ai-interview-platform/ai-interview-platform/src/main/resources/applicati
 **/.env.development
 **/.env.production
 **/.env.*.local
+uploads/

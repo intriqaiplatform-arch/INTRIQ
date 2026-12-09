@@ -34,7 +34,7 @@ public class AIService {
 
             Map<String, Object> body = new HashMap<>();
 
-            body.put("model", "llama-3.3-70b-versatile");
+            body.put("model", "openai/gpt-oss-120b");
 
             body.put(
                     "messages",

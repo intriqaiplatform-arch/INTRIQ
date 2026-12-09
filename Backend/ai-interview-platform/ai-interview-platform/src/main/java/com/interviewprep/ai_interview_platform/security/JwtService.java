@@ -11,11 +11,11 @@ import java.util.Date;
 
 @Service
 public class JwtService {
-
-    private static final String SECRET =
-            "mysecretkeymysecretkeymysecretkey123456";
-
-    private final Key key = Keys.hmacShaKeyFor(SECRET.getBytes());
+private final Key key = Keys.hmacShaKeyFor(
+        io.jsonwebtoken.io.Decoders.BASE64.decode(
+                System.getenv("JWT_SECRET")
+        )
+);
 
     public String generateToken(String email) {
 
