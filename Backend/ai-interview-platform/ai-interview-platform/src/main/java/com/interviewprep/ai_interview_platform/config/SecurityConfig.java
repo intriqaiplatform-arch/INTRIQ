@@ -123,7 +123,7 @@ public class SecurityConfig {
                 new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                List.of("http://localhost:5173")
+                List.of("https://intriq-dhzf.netlify.app")
         );
 
         configuration.setAllowedMethods(

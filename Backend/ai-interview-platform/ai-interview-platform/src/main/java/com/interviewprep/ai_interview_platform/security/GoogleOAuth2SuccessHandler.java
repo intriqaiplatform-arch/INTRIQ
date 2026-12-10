@@ -53,8 +53,8 @@ public class GoogleOAuth2SuccessHandler
         if (email == null) {
 
             response.sendRedirect(
-                    "http://localhost:5173/login?error=google_email_missing"
-            );
+        "https://intriq-dhzf.netlify.app/login?error=google_email_missing"
+);
 
             return;
         }
@@ -86,8 +86,8 @@ public class GoogleOAuth2SuccessHandler
                         user.getEmail()
                 );
 
-        String redirectUrl =
-                "http://localhost:5173/oauth2/callback"
+       String redirectUrl =
+        "https://intriq-dhzf.netlify.app/oauth2/callback"
                         + "?token="
                         + URLEncoder.encode(
                         token,
