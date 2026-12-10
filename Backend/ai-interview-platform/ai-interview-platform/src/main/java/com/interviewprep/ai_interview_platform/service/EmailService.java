@@ -42,7 +42,9 @@ private final RestTemplate restTemplate = new RestTemplate();
                     String.class
             );
 
-            return response != null && response.contains("\"success\":true");
+            System.out.println("GOOGLE SCRIPT RESPONSE: " + response);
+
+return response != null && response.contains("\"success\":true");
 
         } catch (org.springframework.web.client.RestClientException e) {
             System.err.println("GOOGLE SCRIPT EMAIL ERROR: " + e.getMessage());
