@@ -1,4 +1,4 @@
-import "./../styles/howItWorks.css";
+import "./../styles/howitworks.css";
 
 import Navbar from "../components/Navbar";
 

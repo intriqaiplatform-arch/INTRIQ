@@ -1,4 +1,4 @@
-import "../styles/Interviewheader.css";
+import "../styles/interviewheader.css";
 import { Sparkles, Clock3 } from "lucide-react";
 
 function InterviewHeader({ remainingSeconds }) {
