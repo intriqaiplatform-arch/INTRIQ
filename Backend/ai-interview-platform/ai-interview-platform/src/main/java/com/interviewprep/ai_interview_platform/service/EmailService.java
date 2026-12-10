@@ -8,51 +8,46 @@ import org.springframework.http.MediaType;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;
 
-import java.util.List;
 import java.util.Map;
 
 @Service
 public class EmailService {
 
-    @Value("${resend.api.key}")
-    private String resendApiKey;
+    @Value("${google.script.url}")
+    private String googleScriptUrl;
+
+    @Value("${intriq.shared.secret}")
+    private String sharedSecret;
 
     private final RestTemplate restTemplate = new RestTemplate();
 
-   public boolean sendOtpEmail(String to, String otp) {
+    public boolean sendOtpEmail(String to, String otp) {
+
+        Map<String, String> body = Map.of(
+                "secret", sharedSecret,
+                "email", to,
+                "otp", otp
+        );
 
         HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.APPLICATION_JSON);
-        headers.setBearerAuth(resendApiKey);
 
-        Map<String, Object> body = Map.of(
-                "from", "INTRIQ <onboarding@resend.dev>",
-                "to", List.of(to),
-                "subject", "INTRIQ - Password Reset Verification",
-                "text", "Hello,\n\n"
-                        + "Your verification code is: " + otp
-                        + "\n\nThis code will expire in 5 minutes.\n\n"
-                        + "If you didn't request this password reset, "
-                        + "you can safely ignore this email.\n\n"
-                        + "Team INTRIQ"
-        );
-
-        HttpEntity<Map<String, Object>> request =
+        HttpEntity<Map<String, String>> request =
                 new HttpEntity<>(body, headers);
 
         try {
-    var response = restTemplate.postForEntity(
-            "https://api.resend.com/emails",
-            request,
-            String.class
-    );
+            String response = restTemplate.postForObject(
+                    googleScriptUrl,
+                    request,
+                    String.class
+            );
 
-    return response.getStatusCode().is2xxSuccessful();
+            return response != null && response.contains("\"success\":true");
 
-} catch (org.springframework.web.client.RestClientException e) {
-    System.err.println("RESEND ERROR: " + e.getMessage());
-    e.printStackTrace();
-    return false;
-}
+        } catch (org.springframework.web.client.RestClientException e) {
+            System.err.println("GOOGLE SCRIPT EMAIL ERROR: " + e.getMessage());
+            e.printStackTrace();
+            return false;
+        }
     }
 }
