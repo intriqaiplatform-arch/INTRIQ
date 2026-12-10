@@ -65,7 +65,7 @@ function ResumeMetrics({ review }) {
 
                         <h3>{metric.title}</h3>
 
-                     <h1>{metric.value * 10}%</h1>
+                    <h1>{metric.value}%</h1>
 
                     </div>
 

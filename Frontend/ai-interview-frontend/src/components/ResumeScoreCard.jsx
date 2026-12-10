@@ -28,7 +28,7 @@ function ResumeScoreCard({ score }) {
                 className="score-circle"
                 style={{
                     background: `conic-gradient(
-                       ${getColor()} ${score * 36}deg,
+                       ${getColor()} ${(score / 100) * 360}deg,
                         #ECECFF 0deg
                     )`
                 }}
@@ -36,7 +36,7 @@ function ResumeScoreCard({ score }) {
 
                 <div className="score-inner">
 
-                    <h1>{score * 10}</h1>
+                    <h1>{score}</h1>
 
                     <span>/100</span>
 

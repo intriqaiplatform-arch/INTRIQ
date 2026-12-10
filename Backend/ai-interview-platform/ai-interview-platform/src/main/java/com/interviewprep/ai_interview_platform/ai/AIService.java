@@ -85,9 +85,18 @@ public class AIService {
         String prompt = """
 You are an expert ATS Resume Reviewer.
 
-Analyze the following resume.
+Analyze the following resume carefully.
 
-Return ONLY valid JSON.
+SCORING RULES:
+- Every score must be an integer from 0 to 100.
+- 0 means extremely poor.
+- 50 means average.
+- 100 means excellent.
+- Never return scores above 100.
+- Do not multiply scores by 10 or 100.
+- Return realistic scores based only on the resume content.
+
+Return ONLY valid JSON with no markdown formatting.
 
 {
   "overallScore": 0,
