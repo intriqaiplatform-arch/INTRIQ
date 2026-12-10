@@ -50,6 +50,8 @@ public class EmailService {
     return response.getStatusCode().is2xxSuccessful();
 
 } catch (org.springframework.web.client.RestClientException e) {
+    System.err.println("RESEND ERROR: " + e.getMessage());
+    e.printStackTrace();
     return false;
 }
     }
