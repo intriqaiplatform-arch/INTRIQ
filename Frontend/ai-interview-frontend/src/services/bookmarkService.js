@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:8080/api/bookmarks";
+const API = "https://intriq-h8tb.onrender.com/api/bookmarks";
 
 export async function saveBookmark(data, token){
 
@@ -44,7 +44,7 @@ export async function deleteBookmark(bookmarkId, token) {
 
     const response = await axios.delete(
 
-        `http://localhost:8080/api/bookmarks/${bookmarkId}`,
+        `https://intriq-h8tb.onrender.com/api/bookmarks/${bookmarkId}`,
 
         {
             headers: {

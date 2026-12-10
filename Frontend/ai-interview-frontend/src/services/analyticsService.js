@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:8080/api/analytics";
+const API = "https://intriq-h8tb.onrender.com/api/analytics";
 
 export async function getAnalytics(userId, token) {
 

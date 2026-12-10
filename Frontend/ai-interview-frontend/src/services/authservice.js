@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:8080/api/auth";
+const API_URL = "https://intriq-h8tb.onrender.com/api/auth";
 
 export async function loginUser(email, password) {
 

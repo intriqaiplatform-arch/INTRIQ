@@ -82,7 +82,7 @@ const [emailChanged, setEmailChanged] = useState(false);
         try {
 
             const response = await fetch(
-                "http://localhost:8080/api/profile",
+                "https://intriq-h8tb.onrender.com/api/profile",
                 {
                     method: "PUT",
 

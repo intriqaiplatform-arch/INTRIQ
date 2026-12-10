@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:8080/api/questions";
+const API = "https://intriq-h8tb.onrender.com/api/questions";
 
 export const getQuestions = async (interviewId) => {
 

@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:8080/api/practice";
+const API = "https://intriq-h8tb.onrender.com/api/practice";
 
 export async function getPracticeFeedback(
     question,

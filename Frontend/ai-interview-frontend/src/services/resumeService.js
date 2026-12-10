@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:8080/api/resume";
+const API = "https://intriq-h8tb.onrender.com/api/resume";
 
 export const uploadResume = async (file, userId, token) => {
 

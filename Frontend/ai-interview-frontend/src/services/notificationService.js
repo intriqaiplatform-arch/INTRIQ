@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8080/api/notifications";
+const API_URL = "https://intriq-h8tb.onrender.com/api/notifications";
 
 export const getNotifications = async (token) => {
 

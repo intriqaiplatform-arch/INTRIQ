@@ -28,7 +28,7 @@ const handleLogin = async (e) => {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/api/auth/login",
+            "https://intriq-h8tb.onrender.com/api/auth/login",
             {
                 method: "POST",
                 headers: {
@@ -224,7 +224,7 @@ const handleLogin = async (e) => {
     className="google-button"
     onClick={() => {
         window.location.href =
-            "http://localhost:8080/oauth2/authorization/google";
+            "https://intriq-h8tb.onrender.com/oauth2/authorization/google";
     }}
 >
 

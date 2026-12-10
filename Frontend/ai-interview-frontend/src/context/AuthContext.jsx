@@ -54,7 +54,7 @@ const login = (data, rememberMe) => {
     try {
 
         await fetch(
-            "http://localhost:8080/api/auth/logout",
+            "https://intriq-h8tb.onrender.com/api/auth/logout",
             {
                 method: "POST",
                 credentials: "include"

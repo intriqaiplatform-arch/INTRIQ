@@ -1,5 +1,5 @@
 import axios from "axios";
-const API_URL = "http://localhost:8080/api/dashboard";
+const API_URL = "https://intriq-h8tb.onrender.com/api/dashboard";
 
 export async function getDashboardData(token) {
 
@@ -18,7 +18,7 @@ export async function getDashboardData(token) {
 export async function getRecentInterviews(token) {
 
     const response = await fetch(
-        "http://localhost:8080/api/dashboard/recent",
+        "https://intriq-h8tb.onrender.com/api/dashboard/recent",
         {
             headers: {
                 Authorization: `Bearer ${token}`
@@ -35,7 +35,7 @@ export async function getRecentInterviews(token) {
 export const getProgressData = async (token) => {
 
     const response = await axios.get(
-        "http://localhost:8080/api/dashboard/progress",
+        "https://intriq-h8tb.onrender.com/api/dashboard/progress",
         {
             headers: {
                 Authorization: `Bearer ${token}`
@@ -49,7 +49,7 @@ export const getProgressData = async (token) => {
 export const getAllProgressData = async (token) => {
 
     const response = await axios.get(
-        "http://localhost:8080/api/dashboard/progress/all",
+        "https://intriq-h8tb.onrender.com/api/dashboard/progress/all",
         {
             headers: {
                 Authorization: `Bearer ${token}`
@@ -63,7 +63,7 @@ export const getAllProgressData = async (token) => {
 export async function getRecommendations(token) {
 
     const response = await fetch(
-        "http://localhost:8080/api/dashboard/recommendations",
+        "https://intriq-h8tb.onrender.com/api/dashboard/recommendations",
         {
             headers: {
                 Authorization: `Bearer ${token}`

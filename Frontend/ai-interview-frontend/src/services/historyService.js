@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:8080/api/interviews";
+const API = "https://intriq-h8tb.onrender.com/api/interviews";
 
 export async function getHistory(userId, token) {
 

@@ -79,7 +79,7 @@ const isPasswordValid =
 
         const response = await fetch(
 
-            "http://localhost:8080/api/auth/reset-password",
+            "https://intriq-h8tb.onrender.com/api/auth/reset-password",
 
             {
 

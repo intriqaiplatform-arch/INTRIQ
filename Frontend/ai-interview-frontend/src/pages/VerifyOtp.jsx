@@ -19,7 +19,7 @@ setResending(true);
     try {
 
         const response = await fetch(
-            "http://localhost:8080/api/auth/verify-otp",
+            "https://intriq-h8tb.onrender.com/api/auth/verify-otp",
             {
                 method: "POST",
                 headers: {
@@ -61,7 +61,7 @@ setResending(true);
     try {
 
         const response = await fetch(
-            "http://localhost:8080/api/auth/forgot-password",
+            "https://intriq-h8tb.onrender.com/api/auth/forgot-password",
             {
                 method: "POST",
                 headers: {

@@ -79,7 +79,7 @@ const handleSignup = async (e) => {
     try {
 
         const response = await fetch(
-            "http://localhost:8080/api/auth/signup",
+            "https://intriq-h8tb.onrender.com/api/auth/signup",
             {
                 method: "POST",
 
@@ -354,7 +354,7 @@ const handleSignup = async (e) => {
     className="google-button"
     onClick={() => {
         window.location.href =
-            "http://localhost:8080/oauth2/authorization/google";
+            "https://intriq-h8tb.onrender.com/oauth2/authorization/google";
     }}
 >
     <img

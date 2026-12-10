@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API = "http://localhost:8080/api/weekly-goal";
+const API = "https://intriq-h8tb.onrender.com/api/weekly-goal";
 
 export async function getWeeklyGoal(userId, token) {
 
