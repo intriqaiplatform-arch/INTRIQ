@@ -19,7 +19,7 @@ public class EmailService {
     @Value("${intriq.shared.secret}")
     private String sharedSecret;
 
-    private final RestTemplate restTemplate = new RestTemplate();
+private final RestTemplate restTemplate = new RestTemplate();
 
     public boolean sendOtpEmail(String to, String otp) {
 
