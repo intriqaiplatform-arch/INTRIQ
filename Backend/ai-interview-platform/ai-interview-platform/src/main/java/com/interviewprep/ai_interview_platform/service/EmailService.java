@@ -36,11 +36,17 @@ private final RestTemplate restTemplate = new RestTemplate();
                 new HttpEntity<>(body, headers);
 
         try {
-            String response = restTemplate.postForObject(
-                    googleScriptUrl,
-                    request,
-                    String.class
-            );
+          var responseEntity = restTemplate.postForEntity(
+        googleScriptUrl,
+        request,
+        String.class
+);
+
+System.out.println("GOOGLE SCRIPT STATUS: " + responseEntity.getStatusCode());
+System.out.println("GOOGLE SCRIPT HEADERS: " + responseEntity.getHeaders());
+System.out.println("GOOGLE SCRIPT BODY: " + responseEntity.getBody());
+
+String response = responseEntity.getBody();
 
             System.out.println("GOOGLE SCRIPT RESPONSE: " + response);
 
