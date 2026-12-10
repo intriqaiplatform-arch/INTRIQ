@@ -92,10 +92,17 @@ public class AuthService {
 
         String otp = otpService.generateOtp(request.getEmail());
 
-        emailService.sendOtpEmail(request.getEmail(), otp);
+boolean emailSent = emailService.sendOtpEmail(
+        request.getEmail(),
+        otp
+);
 
-        return "OTP sent successfully";
+if (!emailSent) {
+    otpService.clearOtp(request.getEmail());
+    return "Unable to send OTP. Please try again later.";
+}
 
+return "OTP sent successfully";
     }
     public String resetPassword(ResetPasswordRequest request) {
 

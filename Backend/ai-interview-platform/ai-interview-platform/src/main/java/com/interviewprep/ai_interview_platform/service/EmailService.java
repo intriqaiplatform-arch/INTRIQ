@@ -5,7 +5,6 @@ import org.springframework.beans.factory.annotation.Value;
 import org.springframework.http.HttpEntity;
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;
-import org.springframework.scheduling.annotation.Async;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestTemplate;
 
@@ -20,8 +19,7 @@ public class EmailService {
 
     private final RestTemplate restTemplate = new RestTemplate();
 
-    @Async
-    public void sendOtpEmail(String to, String otp) {
+   public boolean sendOtpEmail(String to, String otp) {
 
         HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.APPLICATION_JSON);
@@ -42,10 +40,17 @@ public class EmailService {
         HttpEntity<Map<String, Object>> request =
                 new HttpEntity<>(body, headers);
 
-        restTemplate.postForEntity(
-                "https://api.resend.com/emails",
-                request,
-                String.class
-        );
+        try {
+    var response = restTemplate.postForEntity(
+            "https://api.resend.com/emails",
+            request,
+            String.class
+    );
+
+    return response.getStatusCode().is2xxSuccessful();
+
+} catch (org.springframework.web.client.RestClientException e) {
+    return false;
+}
     }
 }
