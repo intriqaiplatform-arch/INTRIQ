@@ -16,7 +16,7 @@ export const submitAnswer = async (data) => {
         throw new Error("Failed to submit answer");
     }
 
-    return response.json();
+    return response.text();
 };
 
 export const getAnswer = async (questionId) => {
