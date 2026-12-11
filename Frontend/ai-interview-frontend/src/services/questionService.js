@@ -1,39 +1,35 @@
-import axios from "axios";
+
+import { apiFetch } from "./apiClient";
 
 const API = "https://intriq-h8tb.onrender.com/api/questions";
 
 export const getQuestions = async (interviewId) => {
-
-    const token =
-        localStorage.getItem("token") ||
-        sessionStorage.getItem("token");
-
-    const response = await axios.get(
-        `${API}/interview/${interviewId}`,
-        {
-            headers: {
-                Authorization: `Bearer ${token}`
-            }
-        }
+    const response = await apiFetch(
+        `${API}/interview/${interviewId}`
     );
 
-    return response.data;
+    if (!response.ok) {
+        throw new Error("Failed to fetch questions");
+    }
+
+    return response.json();
 };
+
 export const generateQuestions = async (interviewId) => {
-
-    const token =
-        localStorage.getItem("token") ||
-        sessionStorage.getItem("token");
-
-    const response = await axios.post(
+    const response = await apiFetch(
         `${API}/generate/${interviewId}`,
-        {},
         {
+            method: "POST",
             headers: {
-                Authorization: `Bearer ${token}`
-            }
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({})
         }
     );
 
-    return response.data;
+    if (!response.ok) {
+        throw new Error("Failed to generate questions");
+    }
+
+    return response.json();
 };

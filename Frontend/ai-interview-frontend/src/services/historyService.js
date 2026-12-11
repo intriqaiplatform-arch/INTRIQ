@@ -1,25 +1,16 @@
-import axios from "axios";
+
+import { apiFetch } from "./apiClient";
 
 const API = "https://intriq-h8tb.onrender.com/api/interviews";
 
 export async function getHistory(userId, token) {
-
-    const response = await axios.get(
-
-        `${API}/history/${userId}`,
-
-        {
-
-            headers: {
-
-                Authorization: `Bearer ${token}`
-
-            }
-
-        }
-
+    const response = await apiFetch(
+        `${API}/history/${userId}`
     );
 
-    return response.data;
+    if (!response.ok) {
+        throw new Error("Failed to fetch interview history");
+    }
 
+    return response.json();
 }

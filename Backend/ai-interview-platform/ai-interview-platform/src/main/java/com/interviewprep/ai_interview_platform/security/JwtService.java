@@ -1,4 +1,6 @@
+
 package com.interviewprep.ai_interview_platform.security;
+
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jws;
 import io.jsonwebtoken.Jwts;
@@ -11,22 +13,26 @@ import java.util.Date;
 
 @Service
 public class JwtService {
-private final Key key = Keys.hmacShaKeyFor(
-        io.jsonwebtoken.io.Decoders.BASE64.decode(
-                System.getenv("JWT_SECRET")
-        )
-);
+
+    private final Key key = Keys.hmacShaKeyFor(
+            io.jsonwebtoken.io.Decoders.BASE64.decode(
+                    System.getenv("JWT_SECRET")
+            )
+    );
 
     public String generateToken(String email) {
 
         return Jwts.builder()
                 .setSubject(email)
                 .setIssuedAt(new Date())
-                .setExpiration(new Date(System.currentTimeMillis()
-                        + 1000 * 60 * 60 * 24))
+                .setExpiration(new Date(
+                        System.currentTimeMillis()
+                                + 1000L * 60 * 15
+                ))
                 .signWith(key, SignatureAlgorithm.HS256)
                 .compact();
     }
+
     public String extractUsername(String token) {
 
         Jws<Claims> claims = Jwts.parserBuilder()

@@ -1,28 +1,24 @@
-import axios from "axios";
+
+import { apiFetch } from "./apiClient";
 
 const API = "https://intriq-h8tb.onrender.com/api/resume";
 
 export const uploadResume = async (file, userId, token) => {
-
     const formData = new FormData();
 
     formData.append("file", file);
 
-    const response = await axios.post(
-
+    const response = await apiFetch(
         `${API}/upload/${userId}`,
-
-        formData,
-
         {
-            headers: {
-                Authorization: `Bearer ${token}`,
-                "Content-Type": "multipart/form-data"
-            }
+            method: "POST",
+            body: formData
         }
-
     );
 
-    return response.data;
+    if (!response.ok) {
+        throw new Error("Failed to upload resume");
+    }
 
+    return response.json();
 };

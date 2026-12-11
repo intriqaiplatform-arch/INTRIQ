@@ -1,67 +1,52 @@
-import axios from "axios";
+
+import { apiFetch } from "./apiClient";
 
 const API_URL = "https://intriq-h8tb.onrender.com/api/notifications";
 
 export const getNotifications = async (token) => {
+    const response = await apiFetch(API_URL);
 
-    const response = await axios.get(
-        API_URL,
-        {
-            headers: {
-                Authorization: `Bearer ${token}`
-            }
-        }
-    );
+    if (!response.ok) {
+        throw new Error("Failed to fetch notifications");
+    }
 
-    return response.data;
+    return response.json();
 };
-
 
 export const getUnreadCount = async (token) => {
+    const response = await apiFetch(`${API_URL}/unread-count`);
 
-    const response = await axios.get(
-        `${API_URL}/unread-count`,
-        {
-            headers: {
-                Authorization: `Bearer ${token}`
-            }
-        }
-    );
+    if (!response.ok) {
+        throw new Error("Failed to fetch unread count");
+    }
 
-    return response.data;
+    return response.json();
 };
 
+export const markNotificationAsRead = async (id, token) => {
+    const response = await apiFetch(`${API_URL}/${id}/read`, {
+        method: "PUT",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({})
+    });
 
-export const markNotificationAsRead = async (
-    id,
-    token
-) => {
-
-    await axios.put(
-        `${API_URL}/${id}/read`,
-        {},
-        {
-            headers: {
-                Authorization: `Bearer ${token}`
-            }
-        }
-    );
-
+    if (!response.ok) {
+        throw new Error("Failed to mark notification as read");
+    }
 };
 
+export const markAllNotificationsAsRead = async (token) => {
+    const response = await apiFetch(`${API_URL}/read-all`, {
+        method: "PUT",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({})
+    });
 
-export const markAllNotificationsAsRead = async (
-    token
-) => {
-
-    await axios.put(
-        `${API_URL}/read-all`,
-        {},
-        {
-            headers: {
-                Authorization: `Bearer ${token}`
-            }
-        }
-    );
-
+    if (!response.ok) {
+        throw new Error("Failed to mark all notifications as read");
+    }
 };

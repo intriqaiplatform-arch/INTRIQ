@@ -28,7 +28,7 @@ import OAuth2Callback from "./pages/OAuth2Callback";
 import { useAuth } from "./context/AuthContext";
 function App() {
 
-    const { token } = useAuth();
+    const { token, authLoading } = useAuth();
 
     return (
 
@@ -52,14 +52,16 @@ function App() {
     path="/about"
     element={<About />}
 />
-            <Route
-                path="/login"
-                element={
-                    token
-                        ? <Navigate to="/dashboard" replace />
-                        : <Login />
-                }
-            />
+           <Route
+    path="/login"
+    element={
+        authLoading
+            ? <div>Loading...</div>
+            : token
+                ? <Navigate to="/dashboard" replace />
+                : <Login />
+    }
+/>
 
             <Route
                 path="/signup"

@@ -2,6 +2,7 @@ import "./../styles/profile.css";
 
 import Sidebar from "../components/Sidebar";
 import Header from "../components/Header";
+import { apiFetch } from "../services/apiClient";
 
 import {
     HiOutlineUserCircle,
@@ -81,22 +82,19 @@ const [emailChanged, setEmailChanged] = useState(false);
 
         try {
 
-            const response = await fetch(
-                "https://intriq-h8tb.onrender.com/api/profile",
-                {
-                    method: "PUT",
-
-                    headers: {
-                        "Content-Type": "application/json",
-                        "Authorization": `Bearer ${token}`
-                    },
-
-                    body: JSON.stringify({
-                        name: name.trim(),
-                        email: email.trim()
-                    })
-                }
-            );
+            const response = await apiFetch(
+    "https://intriq-h8tb.onrender.com/api/profile",
+    {
+        method: "PUT",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            name: name.trim(),
+            email: email.trim()
+        })
+    }
+);
 
             if (!response.ok) {
 

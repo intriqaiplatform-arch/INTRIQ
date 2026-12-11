@@ -1,59 +1,42 @@
-import axios from "axios";
+
+import { apiFetch } from "./apiClient";
 
 const API = "https://intriq-h8tb.onrender.com/api/bookmarks";
 
-export async function saveBookmark(data, token){
+export async function saveBookmark(data, token) {
+    const response = await apiFetch(API, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(data)
+    });
 
-    const response = await axios.post(
+    if (!response.ok) {
+        throw new Error("Failed to save bookmark");
+    }
 
-        API,
-
-        data,
-
-        {
-            headers:{
-                Authorization:`Bearer ${token}`
-            }
-        }
-
-    );
-
-    return response.data;
-
+    return response.json();
 }
 
-export async function getBookmarks(userId, token){
+export async function getBookmarks(userId, token) {
+    const response = await apiFetch(`${API}/${userId}`);
 
-    const response = await axios.get(
+    if (!response.ok) {
+        throw new Error("Failed to fetch bookmarks");
+    }
 
-        `${API}/${userId}`,
-
-        {
-            headers:{
-                Authorization:`Bearer ${token}`
-            }
-        }
-
-    );
-
-    return response.data;
-
+    return response.json();
 }
 
 export async function deleteBookmark(bookmarkId, token) {
+    const response = await apiFetch(`${API}/${bookmarkId}`, {
+        method: "DELETE"
+    });
 
-    const response = await axios.delete(
+    if (!response.ok) {
+        throw new Error("Failed to delete bookmark");
+    }
 
-        `https://intriq-h8tb.onrender.com/api/bookmarks/${bookmarkId}`,
-
-        {
-            headers: {
-                Authorization: `Bearer ${token}`
-            }
-        }
-
-    );
-
-    return response.data;
-
+    return response.json();
 }

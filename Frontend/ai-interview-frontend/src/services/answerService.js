@@ -1,56 +1,44 @@
-import axios from "axios";
+
+import { apiFetch } from "./apiClient";
 
 const API = "https://intriq-h8tb.onrender.com/api/answers";
 
 export const submitAnswer = async (data) => {
+    const response = await apiFetch(`${API}/submit`, {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify(data)
+    });
 
-    const token =
-        localStorage.getItem("token") ||
-        sessionStorage.getItem("token");
+    if (!response.ok) {
+        throw new Error("Failed to submit answer");
+    }
 
-    const response = await axios.post(
-        `${API}/submit`,
-        data,
-        {
-            headers: {
-                Authorization: `Bearer ${token}`
-            }
-        }
-    );
-
-    return response.data;
+    return response.json();
 };
+
 export const getAnswer = async (questionId) => {
-
-    const token =
-        localStorage.getItem("token") ||
-        sessionStorage.getItem("token");
-
-    const response = await axios.get(
-        `${API}/question/${questionId}`,
-        {
-            headers: {
-                Authorization: `Bearer ${token}`
-            }
-        }
+    const response = await apiFetch(
+        `${API}/question/${questionId}`
     );
 
-    return response.data;
+    if (!response.ok) {
+        throw new Error("Failed to fetch answer");
+    }
+
+    return response.json();
 };
+
 export const getResults = async (interviewId) => {
-
-    const token =
-        localStorage.getItem("token") ||
-        sessionStorage.getItem("token");
-
-    const response = await axios.get(
-        `${API}/results/${interviewId}`,
-        {
-            headers: {
-                Authorization: `Bearer ${token}`
-            }
-        }
+    const response = await apiFetch(
+        `${API}/results/${interviewId}`
     );
 
-    return response.data;
+    if (!response.ok) {
+        throw new Error("Failed to fetch results");
+    }
+
+    return response.json();
 };

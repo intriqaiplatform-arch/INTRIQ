@@ -12,6 +12,8 @@ import com.interviewprep.ai_interview_platform.dto.ResetPasswordRequest;
 import com.interviewprep.ai_interview_platform.dto.LoginResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.web.server.ResponseStatusException;
+import com.interviewprep.ai_interview_platform.entity.RefreshToken;
+import org.springframework.transaction.annotation.Transactional;
 @Service
 public class AuthService {
     private final UserRepository userRepository;
@@ -21,18 +23,21 @@ public class AuthService {
 
 
     private final OtpService otpService;
-    public AuthService(UserRepository userRepository,
-                       BCryptPasswordEncoder passwordEncoder,
-                       JwtService jwtService,
-                       EmailService emailService,
-                       OtpService otpService) {
+    private final RefreshTokenService refreshTokenService;
+   public AuthService(UserRepository userRepository,
+                   BCryptPasswordEncoder passwordEncoder,
+                   JwtService jwtService,
+                   EmailService emailService,
+                   OtpService otpService,
+                   RefreshTokenService refreshTokenService) {
 
-        this.userRepository = userRepository;
-        this.passwordEncoder = passwordEncoder;
-        this.jwtService = jwtService;
-        this.emailService = emailService;
-        this.otpService = otpService;
-    }
+    this.userRepository = userRepository;
+    this.passwordEncoder = passwordEncoder;
+    this.jwtService = jwtService;
+    this.emailService = emailService;
+    this.otpService = otpService;
+    this.refreshTokenService = refreshTokenService;
+}
     public String signup(SignupRequest request){
         User existingUser = userRepository.findByEmail(request.getEmail());
 
@@ -145,4 +150,48 @@ return "OTP sent successfully";
         return "OTP verified successfully";
 
     }
+    public String createRefreshToken(String email, boolean rememberMe) {
+
+    User user = userRepository.findByEmail(email);
+
+    if (user == null) {
+        throw new ResponseStatusException(
+                HttpStatus.UNAUTHORIZED,
+                "User not found"
+        );
+    }
+
+    java.time.Duration validity = rememberMe
+        ? java.time.Duration.ofDays(30)
+        : java.time.Duration.ofHours(12);
+
+    return refreshTokenService.createRefreshToken(user, validity);
+}
+@Transactional(readOnly = true)
+public LoginResponse refreshLogin(String rawToken) {
+
+    try {
+        RefreshToken refreshToken =
+                refreshTokenService.verifyRefreshToken(rawToken);
+
+        User user = refreshToken.getUser();
+
+        String newAccessToken =
+                jwtService.generateToken(user.getEmail());
+
+        return new LoginResponse(
+                newAccessToken,
+                user.getId(),
+                user.getName(),
+                user.getEmail()
+        );
+
+    } catch (IllegalArgumentException e) {
+
+        throw new ResponseStatusException(
+                HttpStatus.UNAUTHORIZED,
+                "Refresh session expired. Please sign in again."
+        );
+    }
+}
 }

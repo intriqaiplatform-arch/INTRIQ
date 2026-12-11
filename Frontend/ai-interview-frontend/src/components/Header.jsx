@@ -95,9 +95,9 @@ const handleSearch = (e) => {
         user?.username ||
         "User";
 
-  const handleLogout = () => {
+  const handleLogout = async () => {
 
-    logout();
+    await logout();
 
     navigate("/", {
         replace: true

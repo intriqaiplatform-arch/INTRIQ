@@ -11,27 +11,29 @@ import org.springframework.security.core.Authentication;
 import org.springframework.security.oauth2.core.user.OAuth2User;
 import org.springframework.security.web.authentication.AuthenticationSuccessHandler;
 import org.springframework.stereotype.Component;
+import com.interviewprep.ai_interview_platform.service.RefreshTokenService;
 
 import java.io.IOException;
 import java.net.URLEncoder;
 import java.nio.charset.StandardCharsets;
 import java.util.UUID;
-
+import org.springframework.http.ResponseCookie;
+import java.time.Duration;
 @Component
 public class GoogleOAuth2SuccessHandler
         implements AuthenticationSuccessHandler {
 
     private final UserRepository userRepository;
-    private final JwtService jwtService;
+   
+    private final RefreshTokenService refreshTokenService;
 
-    public GoogleOAuth2SuccessHandler(
-            UserRepository userRepository,
-            JwtService jwtService
-    ) {
-        this.userRepository = userRepository;
-        this.jwtService = jwtService;
-    }
-
+   public GoogleOAuth2SuccessHandler(
+        UserRepository userRepository,
+        JwtService jwtService,
+        RefreshTokenService refreshTokenService) {
+    this.userRepository = userRepository;
+    this.refreshTokenService = refreshTokenService;
+}
     @Override
     public void onAuthenticationSuccess(
             HttpServletRequest request,
@@ -81,27 +83,31 @@ public class GoogleOAuth2SuccessHandler
             userRepository.save(user);
         }
 
-        String token =
-                jwtService.generateToken(
-                        user.getEmail()
-                );
+        
+                String refreshToken = refreshTokenService.createRefreshToken(
+        user, Duration.ofDays(30)
+);
 
-       String redirectUrl =
+ResponseCookie refreshCookie = ResponseCookie.from(
+        "INTRIQ_REFRESH", refreshToken
+)
+        .httpOnly(true)
+        .secure(true)
+        .sameSite("None")
+        .path("/api/auth")
+        .maxAge(Duration.ofDays(30))
+        .build();
+
+response.addHeader("Set-Cookie", refreshCookie.toString());
+
+    String redirectUrl =
         "https://intriq-dhzf.netlify.app/oauth2/callback"
-                        + "?token="
-                        + URLEncoder.encode(
-                        token,
-                        StandardCharsets.UTF_8
-                )
-                        + "&id="
-                        + user.getId()
-                        + "&name="
-                        + URLEncoder.encode(
+                + "?id=" + user.getId()
+                + "&name=" + URLEncoder.encode(
                         user.getName(),
                         StandardCharsets.UTF_8
                 )
-                        + "&email="
-                        + URLEncoder.encode(
+                + "&email=" + URLEncoder.encode(
                         user.getEmail(),
                         StandardCharsets.UTF_8
                 );
