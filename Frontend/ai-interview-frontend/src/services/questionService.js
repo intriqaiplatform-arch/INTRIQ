@@ -31,5 +31,5 @@ export const generateQuestions = async (interviewId) => {
         throw new Error("Failed to generate questions");
     }
 
-    return response.json();
+    return response.text();
 };
