@@ -171,11 +171,11 @@ setLoading(false);
 
             setLoading(false);
 
-            if (error.response) {
-
-                alert(error.response.data);
-
-            }
+          if (error.response) {
+    alert(JSON.stringify(error.response.data, null, 2));
+} else {
+    alert(error.message || "Something went wrong. Please try again.");
+}
 
         }
 
