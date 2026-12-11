@@ -55,7 +55,7 @@ public class GoogleOAuth2SuccessHandler
         if (email == null) {
 
             response.sendRedirect(
-        "https://intriq-dhzf.netlify.app/login?error=google_email_missing"
+        "https://intriq-nu.vercel.app/login?error=google_email_missing"
 );
 
             return;
@@ -101,7 +101,7 @@ ResponseCookie refreshCookie = ResponseCookie.from(
 response.addHeader("Set-Cookie", refreshCookie.toString());
 
     String redirectUrl =
-        "https://intriq-dhzf.netlify.app/oauth2/callback"
+        "https://intriq-nu.vercel.app/oauth2/callback"
                 + "?id=" + user.getId()
                 + "&name=" + URLEncoder.encode(
                         user.getName(),

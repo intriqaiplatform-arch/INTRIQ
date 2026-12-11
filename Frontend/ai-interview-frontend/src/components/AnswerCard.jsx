@@ -72,6 +72,7 @@ useEffect(() => {
         try {
 
             const savedAnswer = await getAnswer(question.id);
+            
             setAnswer(savedAnswer);
 
         } catch (error) {

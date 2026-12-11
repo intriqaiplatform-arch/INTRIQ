@@ -122,10 +122,12 @@ public class SecurityConfig {
         CorsConfiguration configuration =
                 new CorsConfiguration();
 
-        configuration.setAllowedOrigins(
-                List.of("https://intriq-dhzf.netlify.app")
-        );
-
+       configuration.setAllowedOrigins(
+        List.of(
+                "https://intriq-dhzf.netlify.app",
+                "https://intriq-nu.vercel.app"
+        )
+);
         configuration.setAllowedMethods(
                 List.of(
                         "GET",

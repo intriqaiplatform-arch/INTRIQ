@@ -28,7 +28,7 @@ export const getAnswer = async (questionId) => {
         throw new Error("Failed to fetch answer");
     }
 
-    return response.json();
+    return response.text();
 };
 
 export const getResults = async (interviewId) => {
