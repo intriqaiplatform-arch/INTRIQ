@@ -7,6 +7,10 @@ import {
 } from "../services/answerService";
 function AnswerCard({ question, disabled, onSavingChange }) {
   const [answer, setAnswer] = useState("");
+  useEffect(() => {
+    setAnswer("");
+    setSaveStatus("Auto Saved");
+}, [question?.id]);
 const [saveStatus, setSaveStatus] = useState("Auto Saved");
 const [isSaving, setIsSaving] = useState(false);
 const [isListening, setIsListening] = useState(false);
