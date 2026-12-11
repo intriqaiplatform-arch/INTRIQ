@@ -32,7 +32,7 @@ export const startInterview = async (interviewId) => {
         throw new Error("Failed to start interview");
     }
 
-    return response.json();
+    return response.text();
 };
 
 export const getRemainingTime = async (interviewId) => {

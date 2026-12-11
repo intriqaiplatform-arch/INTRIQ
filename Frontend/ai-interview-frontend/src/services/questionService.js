@@ -12,7 +12,7 @@ export const getQuestions = async (interviewId) => {
         throw new Error("Failed to fetch questions");
     }
 
-    return response.json();
+    return response.text();
 };
 
 export const generateQuestions = async (interviewId) => {
