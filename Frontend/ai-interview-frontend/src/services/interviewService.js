@@ -16,7 +16,7 @@ export const createInterview = async (data) => {
         throw new Error("Failed to create interview");
     }
 
-    return response.text();
+    return response.json();
 };
 
 export const startInterview = async (interviewId) => {
@@ -58,7 +58,7 @@ export const finishInterview = async (interviewId) => {
         throw new Error("Failed to finish interview");
     }
 
-    return response.json();
+    return response.text();
 };
 
 export const getInterviewSummary = async (interviewId) => {
